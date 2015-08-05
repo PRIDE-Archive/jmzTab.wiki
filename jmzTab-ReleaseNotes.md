@@ -24,12 +24,6 @@ smh.addDefaultStableColumns();
 // add other optional columns
 smh.addSearchEngineScoreOptionalColumn(PSMColumn.SEARCH_ENGINE_SCORE, 1, null);
 ```
----
-
-**mzTab Specification Document 1.0.0 - final version (20. June 2014)**
-  * Final version 1.0.0 of the mzTab file format
-
----
 
 **jmzTab version 3.0.0 - (1. August 2014)**
   * update version of the library to the Specification Document 1.0 RC 5 - (30. June 2014)
@@ -37,12 +31,6 @@ smh.addSearchEngineScoreOptionalColumn(PSMColumn.SEARCH_ENGINE_SCORE, 1, null);
   * first version of mzIdentML converter
   * general refinements and bug fixing
   * update mzTab examples
-
----
-
-**mzTab Specification Document 1.0 RC 5 - (11. December 2013)**
-  * A completely updated version of the mzTab format specification
-  * Version currently submitted to the PSI document process
 
 ---
 
@@ -150,49 +138,5 @@ smh.addSearchEngineScoreOptionalColumn(PSMColumn.SEARCH_ENGINE_SCORE, 1, null);
   * NEW FEATURE: Updated library to support mzTab 0.9.2
     * Only uses "NA" to report missing values
     * Added "smiles" and "inchi\_key" columns to the small molecules section.
-
----
-
-**mztab-java version 1.0.6 - (24. April 2012)**
-  * BUGFIX: Test cases contained strings where the Tab character was not escaped.
-
----
-
-**mztab-java version 1.0.5 - (7. March 2012)**
-  * BUGFIX: Fixed two bugs that cause NULL pointer exceptions in case string values were set to NULL.
-
----
-
-**mztab-java version 1.0.4 - (6. March 2012)**
-  * NEW FEATURE: Updated to support mzTab version 0.8.
-  * NEW FEATURE: Added additional checks to make sure the set values are valid.
-
----
-
-**mztab-java version 1.0.3 - (24. November 2011)**
-  * NEW FEATURE: Updated to support mzTab version 0.7. Renamed Subsample get/setQuantitationReagent to get/setQuantificationReagent.
-
----
-
-**mztab-java version 1.0.2 - (14. November 2011)**
-  * NEW FEATURE: Added additional constructor to SpecRef.
-  * NEW FEATURE: Added function addSpecRef to Peptide and SmallMolecule to set spectrum references more easily.
-  * BUGFIX: Fixed a bug in Unit::setMsFile that caused a null pointer exception.
-
----
-
-**mztab-java version 1.0.1 - (14. November 2011)**
-  * NEW FEATURE: Added support for mzTab version 0.6 (ms\_file references in Unit, spec\_refs in Peptide and SmallMolecule, optional positions in modifications)
-
----
-
-**mztab-java version 1.0.0 - (4. November 2011)**
-  * NEW FEATURE: Added additional function to generate mzTab string with a custom number of subsamples and optional columns.
-  * NEW FEATURE: Protein, Peptide, and SmallMolecule function names made more consistent. **WARNING**: Several function names changed. Please do check your code when updating to this version.
-  * BUGFIX: Custom columns were not written to the mzTab file if a custom column was added during editing.
-  * BUGFIX: Quantitative values were not written to the mzTab file if a subsample was added during editing.
-  * NEW FEATURE: Added support for '"' encapsulated fields.
-  * NEW FEATURE: Incorporated changes proposed by Julian Uszkoreit. Changed all toMzTab functions to use StringBuffer for better performance.
-  * First stable version of the mztab-java API
 
 ---
