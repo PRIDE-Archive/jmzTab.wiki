@@ -94,7 +94,7 @@ The validation messages have a unique identifier are classified in three levels:
 | **Code**: | 1015 |
 | **Level**: | Error |
 | **Original**: | "{0}" value "{1}" is not a valid URI. |
-| **Cause**: | A URI pointing to the unit's source data, (e.g. a PRIDE experiment or a PeptideAtlas build). For example, "MTD  PRIDE\_1234-uri  http://www.ebi.ac.uk/pride/url/to/experiment". |
+| **Cause**: | A URI pointing to the unit's source data, (e.g. a PRIDE experiment or a PeptideAtlas build). For example, "MTD  PRIDE\_1234-uri\_http://www.ebi.ac.uk/pride/url/to/experiment". |
 |           |      |
 |           |      |
 | **Code**: | 1016 |
