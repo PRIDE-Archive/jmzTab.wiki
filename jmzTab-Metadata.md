@@ -6,7 +6,7 @@ The metadata section can provide additional information about the dataset(s) rep
   * "mzTab-type" MUST  always be reported. Two types are possible: 'Quantification' or 'Identification'. Any analyses generating both quantification and identification results MUST be flagged as 'Quantification'.
   * "description" MUST  always be reported.
   * "ms\_run-location[1-n]" MUST  always be reported.
-
+![jmztab-uml.png](/images/jmztab-uml.png)
 # Create Metadata
 ```java
 MZTabDescription tabDescription = new MZTabDescription(MZTabDescription.Mode.Summary, MZTabDescription.Type.Identification);
