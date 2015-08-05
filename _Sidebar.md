@@ -1,4 +1,4 @@
-  * [Home](jmzTab Introduction)
+  * [Introduction](jmzTab Introduction)
     * [Create Metadata](jmzTab Metadata)
     * [Create Header and Fill Data](jmzTab Columns)
   * [Utilities](jmzTab Utilities)
