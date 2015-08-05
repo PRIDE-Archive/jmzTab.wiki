@@ -4,7 +4,7 @@ We create two interfaces, CLI (mzTabCLI) and Simple GUI (mzTabGUI), to simplify 
 
 ## Command Line Interface
 
-In [mzTabCLI Demo](https://code.google.com/p/mztab/source/browse/jmztab/trunk/etcs/command_demo.bat), we provide a couple of examples to help user call command line interface quickly.
+In [mzTabCLI Demo](https://github.com/PRIDE-Utilities/jmzTab/etcs/command_demo.bat), we provide a couple of examples to help user call command line interface quickly.
 
   * print command line help
 ```
@@ -25,7 +25,7 @@ usage: jmztab
 ```
 
 
-  * print special error/warn message based on code, see details of [Error/Warn Message List](jmzTab_message.md).
+  * print special error/warn message based on code, see details of [Error/Warn Message List](jmzTab-Messages).
 ```
 java -jar mzTabCLI.jar -message code=2000
 ```
@@ -79,9 +79,6 @@ java -Xms2048m -jar mzTabCLI.jar -convert inFile=temp/PRIDE_Exp_Complete_Ac_1664
 
 ## Simple GUI
 There are some screenshots about how to use GUI (Click on a screenshot to see the full size version):
-
-![images/jmztab-validate-full.png](images/jmztab-validate-full.png)
-![images/jmztab-convert-full.png](images/jmztab-convert-full.png)
 
 <table>
 <tr>
