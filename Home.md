@@ -2,7 +2,7 @@
 
 jmzTab can read, write and convert mzTab files. jmzTab is free, open-source software written in Java.
 
-![jmztab-uml.png](../images/jmztab-uml.png)
+![jmztab-uml.png](../../images/jmztab-uml.png)
 
 As shown in the figure, MZTabFile class is the central entry point to manage the internal relationships among the different sections in the file. The [MZTabFile](https://code.google.com/p/mztab/source/browse/jmztab/trunk/jmztab-model/src/main/java/uk/ac/ebi/pride/jmztab/model/MZTabFile.java) class contains three key components:
   * **[Metadata](http://code.google.com/p/mztab/source/browse/jmztab/trunk/jmztab-model/src/main/java/uk/ac/ebi/pride/jmztab/model/Metadata.java)**: a mandatory metamodel which provides the definitions contained in the dataset reported in the mzTab file;
