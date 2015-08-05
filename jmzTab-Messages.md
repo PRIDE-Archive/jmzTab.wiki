@@ -94,14 +94,13 @@ The validation messages have a unique identifier are classified in three levels:
 | **Code**: | 1015 |
 | **Level**: | Error |
 | **Original**: | "{0}" value "{1}" is not a valid URI. |
-| **Cause**: | A URI pointing to the unit's source data, (e.g. a PRIDE experiment or a PeptideAtlas build). For example, "MTD  PRIDE\_1234-uri\_http://www.ebi.ac.uk/pride/url/to/experiment". |
+| **Cause**: | A URI pointing to the unit's source data, (e.g. a PRIDE experiment or a PeptideAtlas build). For example, "MTD  PRIDE\_1234-uri http://www.ebi.ac.uk/pride/url/to/experiment". |
 |           |      |
 |           |      |
 | **Code**: | 1016 |
 | **Level**: | Error |
 | **Original**: | "{0}" value "{1}" is not a valid URL. |
-| **Cause**: || Location of the external data file. For example: "[file://C:path](file://C:path)	omy|
-ile" or "[ftp://ftp.ebi.ac.uk/path/to/file](ftp://ftp.ebi.ac.uk/path/to/file)" 
+| **Cause**: || Location of the external data file. For example: "file://C:path/to/my/file" or "ftp://ftp.ebi.ac.uk/path/to/file" |
 |           |      |
 |           |      |
 | **Code**: | 1017 |
