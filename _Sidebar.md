@@ -3,4 +3,4 @@
     * [Create Header and Fill Data](jmzTab Columns)
   * [Utilities](jmzTab Utilities)
     * [Warn/Error Messages](jmzTab Messages)
-  * [jmzTab JavaDoc](java-docs/index.html)
+  * [JavaDoc](http://pride-utilities.github.io/jmzTab/java-doc/)
