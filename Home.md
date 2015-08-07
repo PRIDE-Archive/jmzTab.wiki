@@ -35,7 +35,7 @@ For a list of changes in the latest version of jmzTab see the [ReleaseNotes](jmz
 
 The **latest version** of jmzTab can always be found in the GitHub project at https://github.com/PRIDE-Utilities/jmztab.git.
 
-To check out the latest version of jmzTab using git run:
+To check out the latest version of jmzTab run:
 
 ```
 git clone https://github.com/PRIDE-Utilities/jmztab.git
