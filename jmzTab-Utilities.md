@@ -20,8 +20,8 @@ usage: jmztab
  -h,--help                                  print help message
  -message code=<code>                       print Error/Warn detail message based on code
                                             number.
- -outFile <arg>                             Record error/warn messages into outfile. If
-                                            not set, print message on the screen.
+ -outFile <arg>                             Dump output data to the given file. If
+                                            not set, output data will be dumped on stdout.
 ```
 
 
