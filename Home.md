@@ -49,7 +49,7 @@ For parsing and writing mzTab
 
 ```
 <properties>
-  <jmztab.version>3.0.2</jmztab.version>
+  <jmztab.version>3.0.4</jmztab.version>
 </properties>
 
 <dependency>
@@ -70,7 +70,7 @@ For converting to mzTab
 
 ```
 <properties>
-  <jmztab.version>3.0.2</jmztab.version>
+  <jmztab.version>3.0.4</jmztab.version>
 </properties>
 
 <dependency>
@@ -86,8 +86,8 @@ The jmzTab library can currently only be found in the [EBI](http://www.ebi.ac.uk
 ```
 <repository>
   <id>nexus-ebi-repo</id>
-  <name>The EBI internal repository</name>
-  <url>http://www.ebi.ac.uk/intact/maven/nexus/content/repositories/ebi-repo/</url>
+  <name>EBI Nexus Repository (Release)</name>
+  <url>http://www.ebi.ac.uk/Tools/maven/repos/content/repositories/pst-release/</url>
   <releases/>
   <snapshots>
       <enabled>false</enabled>
